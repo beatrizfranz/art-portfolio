@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ed">
+  <meta name="description" content="The personal art portfolio of Beatriz Franz, featuring realistic animal portraits, wildlife studies, and reflections on compassion for animals.">
+  <title>Beatriz Franz — Art Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="wordmark" href="#top" aria-label="Beatriz Franz home">Beatriz Franz<span>ART PORTFOLIO</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#process">My Process</a>
+        <a href="#about">About Me</a>
+        <a href="#beyond">Beyond the Canvas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A PERSONAL ART PORTFOLIO</p>
+        <h1 id="hero-title">Drawing the details that make every animal <em>unique.</em></h1>
+        <p class="hero-intro">I’m Beatriz Franz, an artist and student drawn to realistic animal portraits, creative exploration, and the beauty of the natural world.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#portfolio">Explore my artwork <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">A little about me</a>
+        </div>
+        <p class="hero-note">ART · OBSERVATION · COMPASSION</p>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-frame">
+          <img src="assets/homepage-cat-detail.webp" alt="Close-up photograph of Beatriz’s colored pencil portrait of a fluffy, blue-eyed cat" fetchpriority="high">
+        </div>
+        <div class="image-note"><span>01</span><span>Selected work · Colored pencil</span></div>
+        <span class="hero-sparkle" aria-hidden="true">✳</span>
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-label="Portfolio introduction">
+      <p>A collection of animal portraits, wildlife studies, and the small details that inspire me.</p>
+    </section>
+
+    <section class="portfolio section-wrap section-space" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE GALLERY</p>
+          <h2 id="portfolio-title">My <em>artwork</em></h2>
+        </div>
+        <p class="section-description">A selection of pieces shaped by patience, observation, and a love of animals.</p>
+      </div>
+
+      <div class="gallery-tools" role="group" aria-label="Filter artwork">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>09</span></button>
+        <button class="filter-button" type="button" data-filter="pets" aria-pressed="false">Pet portraits</button>
+        <button class="filter-button" type="button" data-filter="studies" aria-pressed="false">Wildlife &amp; studies</button>
+      </div>
+
+      <div class="art-grid" id="art-grid">
+        <button class="art-card art-card-feature" type="button" data-category="pets" data-full="assets/cat-blue-eyed.webp" data-title="Cuíca"  data-medium="Colored pencil" data-description="A detailed portrait focused on expressive eyes, layered fur, and small identifying details.">
+          <span class="art-image"><img src="assets/cat-blue-eyed.webp" alt="Blue-eyed fluffy cat portrait in colored pencil" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>Cuíca</strong><small>Pet portrait</small></span><span class="art-index">01</span></span>
+        </button>
+        <button class="art-card" type="button" data-category="pets" data-full="assets/cat-tabby.webp" data-title="Me" data-medium="Colored pencil" data-description="A close study of a tabby cat’s patterned coat and bright green eyes.">
+          <span class="art-image"><img src="assets/cat-tabby.webp" alt="Realistic tabby cat portrait with green eyes" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>Me</strong><small>Pet portrait</small></span><span class="art-index">02</span></span>
+        </button>
+        <button class="art-card" type="button" data-category="pets" data-full="assets/rabbit-portrait.webp" data-title="George" data-medium="Colored pencil" data-description="A warm-toned portrait capturing the soft texture and gentle expression of a rabbit.">
+          <span class="art-image"><img src="assets/rabbit-portrait.webp" alt="Warm, light-brown rabbit portrait on white paper" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>George</strong><small>Pet portrait</small></span><span class="art-index">03</span></span>
+        </button>
+        <button class="art-card" type="button" data-category="pets" data-full="assets/golden-retriever.webp" data-title="Rory"  data-medium="Colored pencil" data-description="A bright portrait with warm golden tones and an expressive, open-mouthed smile.">
+          <span class="art-image"><img src="assets/golden-retriever.webp" alt="Smiling golden retriever portrait in colored pencil" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>Rory</strong><small>Pet portrait</small></span><span class="art-index">04</span></span>
+        </button>
+        <button class="art-card" type="button" data-category="pets" data-full="assets/longhaired-dog.webp" data-title="Franklin" data-medium="Colored pencil" data-description="A detailed dog portrait emphasizing long fur, soft highlights, and expression.">
+          <span class="art-image"><img src="assets/longhaired-dog.webp" alt="Long-haired golden dog portrait in colored pencil" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>Franklin</strong><small>Pet portrait</small></span><span class="art-index">05</span></span>
+        </button>
+        <button class="art-card" type="button" data-category="pets" data-full="assets/dog-framed.webp" data-title="Connie Portrait" data-medium="Colored pencil" data-description="A framed presentation of a cheerful dog portrait.">
+          <span class="art-image"><img src="assets/dog-framed.webp" alt="Framed colored pencil portrait of a cheerful tan-and-white dog" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>Connie Portrait</strong><small>Pet portrait</small></span><span class="art-index">06</span></span>
+        </button>
+        <button class="art-card art-card-wide" type="button" data-category="studies" data-full="assets/fox-study.jpg" data-title="Fox study" data-medium="Animal illustration" data-description="A wildlife study featuring a fox in a seated pose.">
+          <span class="art-image"><img src="assets/fox-study.jpg" alt="Colored pencil study of a fox on textured paper, photographed on a wooden surface" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>Fox study</strong><small>Wildlife illustration</small></span><span class="art-index">07</span></span>
+        </button>
+        <button class="art-card" type="button" data-category="studies" data-full="assets/horse-study.webp" data-title="Study with One Pencil" data-medium="Graphite" data-description="A monochrome study exploring texture, shadow, and the form of a horse’s muzzle.">
+          <span class="art-image"><img src="assets/horse-study.webp" alt="Monochrome graphite study of a horse’s muzzle" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>Study with One Pencil</strong><small>Graphite study</small></span><span class="art-index">08</span></span>
+        </button>
+        <button class="art-card" type="button" data-category="studies" data-full="assets/animal-eye-study.webp" data-title="Lion’s Eye Study" data-medium="Colored pencil study" data-description="A close study of a lion’s eye, surrounded by detailed fur, highlights, and fine texture.">
+          <span class="art-image"><img src="assets/animal-eye-study.webp" alt="Detailed colored pencil study of a lion’s eye surrounded by brown and cream fur" loading="lazy"><span class="view-mark" aria-hidden="true">↗</span></span>
+          <span class="art-caption"><span><strong>Lion’s Eye Study</strong><small>Wildlife study</small></span><span class="art-index">09</span></span>
+        </button>
+      </div>
+      <p class="gallery-footnote">Select any artwork to view a larger image and its details.</p>
+    </section>
+
+    <section class="process-section section-space" id="process" aria-labelledby="process-title">
+      <div class="section-wrap process-layout">
+        <div class="process-image-wrap">
+          <img src="assets/artist-at-work.webp" alt="Beatriz working on a detailed colored pencil cat portrait at her desk" loading="lazy">
+          <span class="process-image-label">A moment in the studio</span>
+        </div>
+        <div class="process-copy">
+          <p class="eyebrow">BEHIND THE ART</p>
+          <h2 id="process-title">The beauty is in the <em>details.</em></h2>
+          <p>Every drawing begins with observation. I enjoy studying the small details that bring an animal to life, from the texture of its fur to the expression in its eyes.</p>
+          <p>Working primarily with colored pencils, I gradually build layers of color, texture, and depth. The process is an ongoing opportunity to experiment, learn, and improve my artistic skills.</p>
+          <div class="process-tags"><span>Observation</span><span>Layering</span><span>Texture</span><span>Patience</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap section-space" id="about" aria-labelledby="about-title">
+      <div class="about-photo-wrap">
+        <img src="assets/beatriz-with-cat.webp" alt="Beatriz holding her gray cat, with her animal artwork displayed behind her" loading="lazy">
+        <span class="about-photo-label">The artist, with a familiar source of inspiration</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">THE ARTIST BEHIND THE WORK</p>
+        <h2 id="about-title">A little about <em>me.</em></h2>
+        <p class="about-lead">I’m Beatriz Franz, an artist and student with a strong interest in realistic animal art and creative expression.</p>
+        <p>I enjoy exploring the details of the natural world through drawing and continuously developing my artistic skills. For me, art is not only about creating a finished image, but also about the process of learning, observing, and finding inspiration in the things around me.</p>
+        <p>This portfolio brings together my artwork, creative interests, and a little of my personal journey.</p>
+      </div>
+    </section>
+
+    <section class="beyond-section section-space" id="beyond" aria-labelledby="beyond-title">
+      <div class="section-wrap">
+        <div class="beyond-heading">
+          <p class="eyebrow">ART, ANIMALS &amp; KINDNESS</p>
+          <h2 id="beyond-title">Beyond the <em>canvas.</em></h2>
+          <p>My appreciation for animals goes beyond art. I believe every animal deserves kindness, responsible care, and the opportunity to find a loving home.</p>
+        </div>
+        <div class="beyond-grid">
+          <article class="beyond-card">
+            <span class="beyond-number">01</span>
+            <h3>Responsible adoption</h3>
+            <p>Adopting an animal is a meaningful commitment that calls for preparation, patience, and care. It means being ready to provide a safe and loving environment throughout that animal’s life.</p>
+          </article>
+          <article class="beyond-card">
+            <span class="beyond-number">02</span>
+            <h3>The role of shelters</h3>
+            <p>Animal shelters and rescue groups help care for animals in need, provide temporary homes, and connect them with people who are prepared to welcome them.</p>
+          </article>
+          <article class="beyond-card">
+            <span class="beyond-number">03</span>
+            <h3>Small ways to help</h3>
+            <p>Volunteering, fostering, donating useful supplies, supporting local shelters, or sharing adoption information are all ways to support animals in your community.</p>
+          </article>
+        </div>
+        <div class="shelter-callout">
+          <div>
+            <p class="eyebrow">MAKE A DIFFERENCE LOCALLY</p>
+            <h3>Find an animal shelter in your city.</h3>
+            <p>Discover how you can support animals in need through volunteering, fostering, donations, or responsible adoption.</p>
+            <p class="directory-note">This directory includes independent shelters and rescue groups. Please contact each organization directly to confirm its current information and opportunities.</p>
+          </div>
+          <a class="button button-light" href="https://www.petfinder.com/animal-shelters-and-rescues/search/" target="_blank" rel="noopener noreferrer">Find shelters &amp; rescues <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="closing-thought">Every animal deserves care, respect, and a chance at a loving home.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <a class="wordmark footer-wordmark" href="#top">Beatriz Franz<span>PERSONAL ART PORTFOLIO</span></a>
+      <p>Art, creativity, and compassion for animals.</p>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </div>
+    <div class="section-wrap footer-bottom"><span>© <span id="year"></span> Beatriz Franz</span><span>Made with care.</span></div>
+  </footer>
+
+  <dialog class="art-dialog" aria-label="Artwork details">
+    <button class="dialog-close" type="button" aria-label="Close artwork view">×</button>
+    <div class="dialog-layout">
+      <div class="dialog-image"><img src="" alt=""></div>
+      <div class="dialog-copy"><p class="eyebrow">SELECTED WORK</p><h2></h2><p class="dialog-medium"></p><p class="dialog-description"></p></div>
+    </div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
